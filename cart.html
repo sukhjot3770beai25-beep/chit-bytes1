@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chit-Bytes | Your Cart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- REACT DRAW THIS PAGE INSIDE THIS EMPTY BOX 🪨 -->
+<div id="root"></div>
+
+<!-- 1. REACT 18 (saved inside js/vendor, so no internet needed). Our JSX is already turned into normal JavaScript in js/build. -->
+<script src="js/vendor/react.production.min.js"></script>
+<script src="js/vendor/react-dom.production.min.js"></script>
+
+<!-- 2. TAKE THE HOOKS OUT OF THE REACT BOX ONCE. EVERY FILE CAN USE THEM. -->
+<script>
+  const { useState, useEffect, useRef, useContext, createContext } = React;
+</script>
+
+<!-- 3. DATA: restaurants, menus and images as ARRAYS -->
+<script src="js/data.js"></script>
+
+<!-- 4. SHARED REACT FILES (same on every page) -->
+<script src="js/build/context.js"></script>
+<script src="js/build/components/Header.js"></script>
+<script src="js/build/components/Footer.js"></script>
+<script src="js/build/App.js"></script>
+
+<!-- 5. THIS PAGE'S OWN COMPONENT -->
+<script src="js/build/pages/Cart.js"></script>
+
+<!-- 6. START! -->
+<script>
+startPage(React.createElement(Cart, null));
+</script>
+
+</body>
+</html>
